@@ -70,3 +70,13 @@ Projeto desenvolvido por Laura Souto.
 ## Licença
 
 Este projeto foi desenvolvido para fins de estudo, prática e portfólio.
+
+
+# meu-site 
+
+## Configuração local 
+
+git config user.name "Laura Souto"
+git config user.email "soutolaura07@gmail.com"
+
+### Conifguração Global (Todos projetos futuros utilizarão esta assinatura)
